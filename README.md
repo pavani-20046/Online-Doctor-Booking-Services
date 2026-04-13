@@ -10,4 +10,3 @@ The development process involved requirement analysis, system design, Firebase i
 
 Future enhancements may include mobile application support, multi-language interfaces, integration with hospital management systems, and AI-based doctor recommendations to further improve user experience and system intelligence.
 
-Overall, the project highlights the effective use of modern web and cloud technologies like Firebase in building a scalable, secure, and user-centric healthcare solution.
